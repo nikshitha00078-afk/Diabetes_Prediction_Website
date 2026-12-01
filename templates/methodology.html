@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methodology | Diabetes Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='methodology.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="logo">Diabetes Prediction System</div>
+
+    <nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a class="active" href="/methodology">Methodology</a></li>
+            <li><a href="/prediction">Prediction</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Project Methodology</h1>
+    <p>Steps followed to build the Diabetes Prediction System.</p>
+</section>
+
+<section class="container">
+
+    <div class="step">
+        <h2>Step 1: Data Collection</h2>
+        <p>
+            The diabetes dataset was collected from Kaggle. It contains medical
+            information such as glucose level, BMI, insulin, blood pressure,
+            pregnancies, skin thickness, diabetes pedigree function and age.
+        </p>
+    </div>
+
+    <div class="step">
+        <h2>Step 2: Data Preprocessing</h2>
+        <p>
+            Missing values were handled, data quality was checked, and the
+            features were transformed using a Quantile Transformer to improve
+            model performance.
+        </p>
+    </div>
+
+    <div class="step">
+        <h2>Step 3: Model Training</h2>
+        <p>
+            The processed dataset was used to train a Machine Learning model.
+            The trained model was saved as <strong>diabetes_model.pkl</strong>.
+        </p>
+    </div>
+
+    <div class="step">
+        <h2>Step 4: Model Deployment</h2>
+        <p>
+            Flask was used to integrate the trained model into a web application,
+            allowing users to enter medical information and receive predictions.
+        </p>
+    </div>
+
+    <div class="step">
+        <h2>Step 5: Prediction</h2>
+        <p>
+            Users enter their medical details through the prediction page.
+            The trained model analyzes the values and predicts whether the
+            person is likely to have diabetes.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Diabetes Prediction System | Machine Learning Project</p>
+</footer>
+
+</body>
+</html>
